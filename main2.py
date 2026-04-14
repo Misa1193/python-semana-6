@@ -2,3 +2,4 @@ print ("Hola mundo")
 print ("Hola mundo")
 
 nombre= input("Ingrese su Nombre")
+edad= input("Ingrese su edad")
